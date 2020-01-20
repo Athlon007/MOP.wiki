@@ -41,15 +41,6 @@ This slider lets you adjust the distance of activating and deactivating objects.
 * 2 - Far: object are going to be activated the 2x of the default distance (ex. 400m instead of 200m)
 * 3 - Very Far: object are going to be activated the 4x of the default distance (ex. 800m instead of 200m)
 
-### Toggled Objects
-
-Disable what objects don't get disabled. **DO NOT DISABLE ANYTHING**, unless you experience serious issues.
-
-**WARNING**: NEVER change these values in-game
-
-* Toggle Vehicles - when unchecked, vehicles will not be affected by MOP. Disabling that option will dramatically decrease the framerate boost
-* Toggle Items - when unchecked, shop items like sausages, beer cases, etc. will not be affected by MOP
-
 ### Safe Mode
 
 Safe Mode prevents MOP from disabling any items that may cause issues with compatibility. With this setting on, only world objects will be disabled, so the buildings, etc.
@@ -97,6 +88,15 @@ This setting refers to the way how MOP checks the screen for visible objects.
 
 * Fast: the default and recommended for most option.
 * Fancy: more detailed and more error proof, but at the cost of performance
+
+## Advanced
+
+Advanced settings of MOP. **DO NOT DISABLE ANYTHING**, unless you experience serious issues.
+
+**WARNING**: NEVER change these values while in-game!
+
+* Toggle Vehicles - when unchecked, vehicles will not be affected by MOP. Disabling that option will dramatically decrease the framerate boost
+* Toggle Items - when unchecked, shop items like sausages, beer cases, etc. will not be affected by MOP
 
 ## Changelog
 
