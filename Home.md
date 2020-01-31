@@ -98,6 +98,10 @@ Advanced settings of MOP. **DO NOT DISABLE ANYTHING**, unless you experience ser
 * Toggle Vehicles - when unchecked, vehicles will not be affected by MOP. Disabling that option will dramatically decrease the framerate boost
 * Toggle Items - when unchecked, shop items like sausages, beer cases, etc. will not be affected by MOP
 
+### Toggle Vehicles Physics Only
+
+Let's MOP to toggle just vehicles' physics only, and not entire models. Will decrease performance boost, but may prevent conflicts with mods that attach something to Satsuma or other cars.
+
 ## Changelog
 
 Here you can find the list of changes in the current MOP release.
