@@ -59,36 +59,6 @@ If enabled, MOP will not disable the body elements of Satsuma. This may fix issu
 
 If your car gets (somehow) stuck in the air, this setting will temporarily disable the vehicle physics toggling. Physics toggling will reenable itself after next save load.
 
-## Occlusion Culling
-
-Occlusion Culling disables rendering of objects that are not visible by camera.
-
-### Object Occlusion
-
-The master switch for Occlusion Culling. Enabling it will allow MOP to load occlusion scripts at the save load. Requires restart.
-
-### Minimum Distance
-
-The minimum distance after the object's visibility in camera is checked. If the player is closer to that object than this value, the object will not be disabled - no matter what.
-
-### Maximum Distance
-
-The maximum distance rays will be sent which check visible objects. Objects that are further than that value will not be checked.
-
-**WARNING:** Large values may cause lag
-**WARNING:** Maximum Distance **CANNOT** be lower than Minimum Occlusion Distance
-
-### Occlusion Sampling Level of Detail
-
-How detailed occlusion sampling is. Sampling refers to how many areas of the screen are checked for visible objects. The higher the sampling, the more error proof occlusion is at the cost of performance.
-
-### Occlusion Method
-
-This setting refers to the way how MOP checks the screen for visible objects.
-
-* Fast: the default and recommended for most option.
-* Fancy: more detailed and more error proof, but at the cost of performance
-
 ## Advanced
 
 Advanced settings of MOP. **DO NOT DISABLE ANYTHING**, unless you experience serious issues.
