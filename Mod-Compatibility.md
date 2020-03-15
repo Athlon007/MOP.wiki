@@ -29,7 +29,7 @@ This is the list of changes applied if the mod is present:
 
 - **Disables toggling for boat object**
 
-## [Moonshinestill](https://www.racedepartment.com/downloads/moonshine-still-revived.30386/)
+## [Moonshine Still Revived](https://www.racedepartment.com/downloads/moonshine-still-revived.30386/)
 
 - **Disables toggling for boat object**
 
@@ -41,7 +41,7 @@ This is the list of changes applied if the mod is present:
 
 - Adds toggling for CD player mod elements (new CDs, CD rack, etc.)
 
-## [CarryMore](https://www.racedepartment.com/downloads/carry-more-backpack-alternative.22396/)
+## [Carry More](https://www.racedepartment.com/downloads/carry-more-backpack-alternative.22396/)
 
 - Adds extra check for when the player is in the CarryMore's backpack
 
@@ -49,7 +49,7 @@ This is the list of changes applied if the mod is present:
 
 - Adds object toggling for mop
 
-## [KekmetAddons](https://www.nexusmods.com/mysummercar/mods/46)
+## [Kekmet Addons](https://www.nexusmods.com/mysummercar/mods/46)
 
 - **Forces Kekmet to toggle only physics, instead of gameobject itself**
 
