@@ -2,8 +2,6 @@ Welcome to the MOP wiki!
 
 Modern Optimization Plugin (MOP) improves the framerate of My Summer Car by disabling game objects that are far away, with the goal of maximum compatibility and user-friendliness.
 
-MOP is also the only mod for My Summer Car that utilizes the runtime [occlusion culling](https://en.wikipedia.org/wiki/Hidden-surface_determination#Occlusion_culling), in order to maximize the performance even on the low-end GPUs.
-
 # Settings
 
 MOP has several settings that help you adjust it for the best experience possible.
@@ -30,6 +28,14 @@ Generates detailed report about your game, that includes:
 
 This button will take you to FAQ page on GitHub.
 
+### MOP Wiki
+
+Redirects you to this page here.
+
+### Donate
+
+Opens the donation page (https://www.paypal.me/figurakonrad).
+
 ## Activating Objects
 
 ### Active Distance
@@ -45,9 +51,25 @@ This slider lets you adjust the distance of activating and deactivating objects.
 
 Safe Mode prevents MOP from disabling any items that may cause issues with compatibility. With this setting on, only world objects will be disabled, so the buildings, etc.
 
+### Enable Sectors
+
+Sectors disable some elements of the game world, if the player enters sector area. Sectors are located at garage, store and repair shop.
+
+## Graphics
+
+Graphics related settings.
+
+### Enable Framerate Limiter
+
+Enables framerate limiter, which locks the maximum FPS to Limit Framerate value.
+
+### Limit Framerate
+
+If Enable Framerate Limiter is checked, this is the value to which framerate is limited to (you can set it from 20 to 120 FPS).
+
 ## Other
 
-### Remove Empty Beer Bottles
+### Destroy Empty Beer Bottles
 
 After drinking a beer from beer case, the empty beer bottles are going to be destroyed as soon as you drank the beer, which will slightly improve the performance.
 
@@ -55,18 +77,15 @@ After drinking a beer from beer case, the empty beer bottles are going to be des
 
 If enabled, MOP will not disable the body elements of Satsuma. This may fix issues with mods that attach to Satsuma itself. **Disabling it will decrease the performance**
 
-### Temporarily Disable Physics Toggling
-
-If your car gets (somehow) stuck in the air, this setting will temporarily disable the vehicle physics toggling. Physics toggling will reenable itself after next save load.
-
 ## Advanced
 
 Advanced settings of MOP. **DO NOT DISABLE ANYTHING**, unless you experience serious issues.
 
 **WARNING**: NEVER change these values while in-game!
 
-* Toggle Vehicles - when unchecked, vehicles will not be affected by MOP. Disabling that option will dramatically decrease the framerate boost
-* Toggle Items - when unchecked, shop items like sausages, beer cases, etc. will not be affected by MOP
+### Ignore Mod Vehicles
+
+Makes MOP ignore vehicles from mods (such as Tangerine Pickup, Drivable Fury, etc.)
 
 ### Toggle Vehicles Physics Only
 
