@@ -1,0 +1,75 @@
+# Mod Compatibility
+
+This is the list of changes applied if the mod is present:
+
+- Elements that are **bolded** decrease the performance of MOP.
+- Elements that are _italicized_ disable some MOP functionality
+
+## [Drivable Fury](https://www.racedepartment.com/downloads/drivable-fury.29885/)
+
+- Adds physics toggling to Fury
+
+## [Second Ferndale](https://www.racedepartment.com/downloads/plugin-second-ferndale.28407/)
+
+- Adds object toggling to Second Ferndale
+
+## [GAZ 24 Volga](https://www.racedepartment.com/downloads/plugin-gaz-24-volga.28653/)
+
+- Adds object toggling for GAZ 24 Volga
+
+## [Police Ferndale](https://www.racedepartment.com/downloads/police-ferndale.30338/)
+
+- Adds physics toggling for Police Ferndale
+
+## [Off-road Hayosiko](https://www.nexusmods.com/mysummercar/mods/36)
+
+- **Forces Hayosiko to toggle only physics, instead of gameobject itself**
+
+## [JetSky](https://www.racedepartment.com/downloads/jet-sky.19967/)
+
+- **Disables toggling for boat object**
+
+## [Moonshinestill](https://www.racedepartment.com/downloads/moonshine-still-revived.30386/)
+
+- **Disables toggling for boat object**
+
+## [Hayosiko Colorful Gauges](https://www.nexusmods.com/mysummercar/mods/50)
+
+- **Forces Hayosiko to toggle only physics, instead of gameobject itself**
+
+## [CD Player Enhanced](https://www.racedepartment.com/downloads/cd-player-enhanced.19002/)
+
+- Adds toggling for CD player mod elements (new CDs, CD rack, etc.)
+
+## [CarryMore](https://www.racedepartment.com/downloads/carry-more-backpack-alternative.22396/)
+
+- Adds extra check for when the player is in the CarryMore's backpack
+
+## [Actual Mop](https://github.com/Athlon007/ActualMop)
+
+- Adds object toggling for mop
+
+## [KekmetAddons](https://www.nexusmods.com/mysummercar/mods/46)
+
+- **Forces Kekmet to toggle only physics, instead of gameobject itself**
+
+## [Bottle Recycling](https://www.nexusmods.com/mysummercar/mods/171)
+
+- _Disables 'Destroy Empty Beer Bottles' function_
+- Adds extra check when toggling items
+
+## [My Summer Fishing Trip](https://www.nexusmods.com/mysummercar/mods/173)
+
+- **Disables toggling for boat**
+
+## [Tangerine FZ-120 Pickup](https://www.nexusmods.com/mysummercar/mods/176)
+
+- Adds physics toggling for Tangerine pickup
+
+## [DonnerTechRacing Satsuma Turbocharger](https://www.racedepartment.com/downloads/donnertechracing-satsuma-turbocharger.31021/)
+
+- **Disables physics toggling for Satsuma**
+
+## [DonnerTechRacing ECUs](https://www.racedepartment.com/downloads/donnertechracing-ecus.31217/)
+
+- **Disables physics toggling for Satsuma**
