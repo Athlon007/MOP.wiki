@@ -68,8 +68,8 @@ This is the list of changes applied if the mod is present:
 
 ## [DonnerTechRacing Satsuma Turbocharger](https://www.racedepartment.com/downloads/donnertechracing-satsuma-turbocharger.31021/)
 
-- **Disables physics toggling for Satsuma**
+- **Disables toggling for Satsuma**
 
 ## [DonnerTechRacing ECUs](https://www.racedepartment.com/downloads/donnertechracing-ecus.31217/)
 
-- **Disables physics toggling for Satsuma**
+- **Disables toggling for Satsuma**
