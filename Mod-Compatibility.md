@@ -1,9 +1,9 @@
-# Mod Compatibility
-
 This is the list of changes applied if the mod is present:
 
 - Elements that are **bolded** decrease the performance of MOP.
 - Elements that are _italicized_ disable some MOP functionality
+
+**If the mod is not listed, that DOES NOT mean it won't work.**
 
 ## [Drivable Fury](https://www.racedepartment.com/downloads/drivable-fury.29885/)
 
