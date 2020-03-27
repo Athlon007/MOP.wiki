@@ -1,3 +1,5 @@
+_Updated: 27.03.2020 for MOP 2.5_
+
 This is the list of changes applied if the mod is present:
 
 - Elements that are **bolded** decrease the performance of MOP.
@@ -73,3 +75,7 @@ This is the list of changes applied if the mod is present:
 ## [DonnerTechRacing ECUs](https://www.racedepartment.com/downloads/donnertechracing-ecus.31217/)
 
 - **Disables toggling for Satsuma**
+
+## [Gifu Addon](https://www.nexusmods.com/mysummercar/mods/48)
+
+- Prevents toggling of new Gifu panel
