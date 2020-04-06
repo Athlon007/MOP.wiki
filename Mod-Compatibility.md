@@ -70,7 +70,7 @@ This is the list of changes applied if the mod is present:
 
 ## [DonnerTechRacing Satsuma Turbocharger](https://www.racedepartment.com/downloads/donnertechracing-satsuma-turbocharger.31021/)
 
-- **Disables toggling for Satsuma**
+- **Disables renderers toggling for Satsuma**
 
 ## [DonnerTechRacing ECUs](https://www.racedepartment.com/downloads/donnertechracing-ecus.31217/)
 
@@ -79,3 +79,7 @@ This is the list of changes applied if the mod is present:
 ## [Gifu Addon](https://www.nexusmods.com/mysummercar/mods/48)
 
 - Prevents toggling of new Gifu panel
+
+## [Supercharger For Satsuma](https://www.racedepartment.com/downloads/supercharger-for-satsuma.27755/)
+
+- **Disables renderers toggling for Satsuma**
