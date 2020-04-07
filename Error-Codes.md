@@ -19,7 +19,7 @@ Places Toggling Error
 ## 90
 Saving Error
 
-# MOP 2.5.3 Error Codes
+# MOP 2.6 Error Codes
 
 ## WORLD_OBJECT_TOGGLE_ERROR_X
 World Object Toggling Error
