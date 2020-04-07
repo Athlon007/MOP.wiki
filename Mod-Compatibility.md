@@ -1,4 +1,4 @@
-_Updated: 06.04.2020._
+_Updated: 2020-06-04_
 
 This is the list of changes applied if the mod is present:
 
