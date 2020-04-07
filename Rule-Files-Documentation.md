@@ -24,7 +24,7 @@ Will make MOP ignore object completely - including it's physics
 
 ### ignore_at_place: <place_name> <object_name>
 
-Ignores object at given place (as gameObject name (YARD/STORE/REPAIRSHOP/INSPECTION)).
+Ignores object at given place (as gameObject name (YARD/STORE/REPAIRSHOP/INSPECTION/Farm)).
 
 ### prevent_toggle_on_object: <vehicle_name> <object_name>
 
