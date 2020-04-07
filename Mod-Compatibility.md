@@ -1,3 +1,17 @@
+# Updating Mod Support
+
+If you installed the mod, MOP will try to download rule file corresponding to the mod automatically on the game start.
+
+If you installed one of the mod listed below, but the rule file didn't download, do the following:
+
+1. Start MSC
+2. Open Mod Settings
+3. Open MOP Settings
+4. Scroll down until you find "Force Update" button
+5. Press that button and wait
+
+# List of supported mods
+
 _Updated: 2020-06-04_
 
 This is the list of changes applied if the mod is present:
