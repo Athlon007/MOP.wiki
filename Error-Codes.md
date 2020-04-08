@@ -54,3 +54,9 @@ Error while loading rule files.
 
 ## SECTOR_RULES_LOAD_ERROR
 Error reading sector rules.
+
+## ITEM_LIST_LOAD_ERROR
+Load error of Item List.
+
+## ITEM_LIST_AT_ITEMS_LOAD_ERROR
+Loading error of itemsf rom ITEMS object.
