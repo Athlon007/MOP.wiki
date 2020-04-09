@@ -21,6 +21,8 @@ This is the list of changes applied if the mod is present:
 
 **If the mod is not listed, that DOES NOT mean it won't work.**
 
+**WARNING:** This mod may or may not corrupt other mods. Use at your own risk!
+
 ## [Drivable Fury](https://www.racedepartment.com/downloads/drivable-fury.29885/)
 
 - Adds physics toggling to Fury
@@ -97,3 +99,19 @@ This is the list of changes applied if the mod is present:
 ## [Supercharger For Satsuma](https://www.racedepartment.com/downloads/supercharger-for-satsuma.27755/)
 
 - **Disables renderers toggling for Satsuma**
+
+# Non supported mods
+
+Below each mod an explenation of why the mod is not supported is provided.
+
+## [KruFPS](https://www.nexusmods.com/mysummercar/mods/132)
+
+- Doubles the functionality of MOP
+
+## [ImproveFPS](https://www.racedepartment.com/downloads/improvefps.19553/)
+
+- (Poorly) doubles the functionality of MOP
+
+## [CheatBox](https://www.racedepartment.com/downloads/plugin-cheatbox.15685/)
+
+- Some functions may not work correctly
