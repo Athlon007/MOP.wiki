@@ -100,7 +100,7 @@ This is the list of changes applied if the mod is present:
 
 - **Disables renderers toggling for Satsuma**
 
-# Non supported mods
+# Not supported mods
 
 Below each mod an explenation of why the mod is not supported is provided.
 
