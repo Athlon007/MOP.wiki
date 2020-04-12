@@ -38,8 +38,8 @@ Places Toggling Error.
 
 **1:** INSPECTION, FARM
 
-## SAVEGAME_ERROR
-Saving Error
+## TOGGLE_ALL_ERROR
+Error while toggling all elements.
 
 ## SAVE_HOOK_ERROR
 Error while hooking save game hook.
