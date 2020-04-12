@@ -7,14 +7,23 @@ World Object Toggling Error.
 Vehicle Toggling Error.
 
 **0:** Satsuma
+
 **1:** Hayosiko
+
 **2:** Jonnez
+
 **3:** Kekmet
+
 **4:** Ruscko
+
 **5:** Ferndale
+
 **6:** Flatbed
+
 **7:** Ferndale
+
 **8:** Boat
+
 **9:** Combine (Experimental)
 
 Anything above 9 is a vehicle mod.
