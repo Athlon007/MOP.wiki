@@ -1,16 +1,29 @@
 MOP error codes introduced in update 2.6. You can find error code on the bottom of MOP_LOG file.
 
 ## WORLD_OBJECT_TOGGLE_ERROR_X
-World Object Toggling Error
+World Object Toggling Error.
 
 ## VEHICLE_TOGGLE_ERROR_X
-Vehicle Toggling Error
+Vehicle Toggling Error.
+
+**0:** Satsuma
+**1:** Hayosiko
+**2:** Jonnez
+**3:** Kekmet
+**4:** Ruscko
+**5:** Ferndale
+**6:** Flatbed
+**7:** Ferndale
+**8:** Boat
+**9:** Combine (Experimental)
+
+Anything above 9 is a vehicle mod.
 
 ## ITEM_TOGGLE_ERROR
-Item Toggling Error
+Item Toggling Error.
 
 ## PLACE_TOGGLE_ERROR_X
-Places Toggling Error
+Places Toggling Error.
 
 **0:** YARD, STORE, REPAIRSHOP
 
@@ -39,3 +52,9 @@ Load error of Item List.
 
 ## ITEM_LIST_AT_ITEMS_LOAD_ERROR
 Loading error of itemsf rom ITEMS object.
+
+## SATSUMA_RENDERER_TOGGLE_ISSUE
+An error has occured while toggling Satsuma renderers.
+
+## SATSUMA_ENGINE_RENDERER_TOGGLE_ISSUE
+Same as above, but only for engine renderers.
