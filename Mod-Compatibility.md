@@ -118,4 +118,4 @@ Below each mod an explenation of why the mod is not supported is provided.
 
 ## [CheatBox](https://www.racedepartment.com/downloads/plugin-cheatbox.15685/)
 
-- Some functions may not work correctly
+- Some functions may not work correctly (such as teleporting items)
