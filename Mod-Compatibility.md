@@ -102,7 +102,7 @@ This is the list of changes applied if the mod is present:
 
 ## [Call Your Cousin](https://www.nexusmods.com/mysummercar/mods/203?tab=description)
 
--- **Disables traffic toggling**
+- **Disables traffic toggling**
 
 # Not supported mods
 
