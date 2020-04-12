@@ -12,7 +12,7 @@ If you installed one of the mod listed below, but the rule file didn't download,
 
 # List of supported mods
 
-_Updated: 2020-06-04_
+_Updated: 2020-13-04_
 
 This is the list of changes applied if the mod is present:
 
@@ -99,6 +99,10 @@ This is the list of changes applied if the mod is present:
 ## [Supercharger For Satsuma](https://www.racedepartment.com/downloads/supercharger-for-satsuma.27755/)
 
 - **Disables renderers toggling for Satsuma**
+
+## [Call Your Cousin](https://www.nexusmods.com/mysummercar/mods/203?tab=description)
+
+-- **Disables traffic toggling**
 
 # Not supported mods
 
