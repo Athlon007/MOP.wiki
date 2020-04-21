@@ -104,6 +104,10 @@ This is the list of changes applied if the mod is present:
 
 - **Disables traffic toggling**
 
+## [Projector Headlights](https://www.nexusmods.com/mysummercar/mods/214)
+
+- **Disables renderers toggling for Satsuma**
+
 # Not supported mods
 
 Below each mod an explenation of why the mod is not supported is provided.
@@ -119,7 +123,3 @@ Below each mod an explenation of why the mod is not supported is provided.
 ## [CheatBox](https://www.racedepartment.com/downloads/plugin-cheatbox.15685/)
 
 - Some functions may not work correctly (such as teleporting items)
-
-## [Projector Headlights](https://www.nexusmods.com/mysummercar/mods/214)
-
-- **Disables renderers toggling for Satsuma**
