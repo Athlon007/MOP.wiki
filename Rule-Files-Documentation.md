@@ -63,4 +63,6 @@ Makes MOP ignore Satsuma's engine renderer.
 Prevents MOP from destroying empty beer bottles.
 
 ## Notes
-* If the object has space in its name, for instance “Some Object” you need to write the space with using %20, for instance: “Some%20Object”.
+* If the object has a space in its name, for instance "Some Object", you have to write the sapce in it's name using %20 (so using ASCII encoding). Example:
+
+```ignore: Some%20Object```
