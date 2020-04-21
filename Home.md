@@ -116,6 +116,8 @@ Generates detailed report about your game, that includes:
 * MOP Version
 * MSCLoader Version
 * MOP Settings Configuration
+* Is game started with Steam
+* Is it the Experimental version (only works if game is started with Steam)
 * List of installed mods
 * List of active rule files
 
