@@ -16,7 +16,13 @@ If you want to learn more about what mods are compatible right now, visit [mod c
 
 Makes MOP ignore provided item by it's gameObject name, but allows to still toggle it's physics
 
-Ex. "ignore: SATSUMA" or "ignore: mop(Clone)"
+Example:
+
+`ignore: SATSUMA` 
+
+or 
+
+`ignore: mop(Clone)`
 
 ### ignore_full: <object_name>
 
@@ -65,4 +71,4 @@ Prevents MOP from destroying empty beer bottles.
 ## Notes
 * If the object has a space in its name, for instance "Some Object", you have to write the sapce in it's name using %20 (so using ASCII encoding). Example:
 
-```ignore: Some%20Object```
+`ignore: Some%20Object`
