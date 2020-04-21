@@ -28,10 +28,10 @@ Opens the [donation website](https://www.paypal.me/figurakonrad).
 
 This slider lets you adjust the distance of activating and deactivating objects.
 
-* 0 - Close: objects are going to be activated the 0.5x of the default distance (ex. 100m instead of 200m)
-* 1 - Default: object are going to be activated the 1x of the default distance
-* 2 - Far: object are going to be activated the 2x of the default distance (ex. 400m instead of 200m)
-* 3 - Very Far: object are going to be activated the 4x of the default distance (ex. 800m instead of 200m)
+* Close: objects are going to be activated the 0.5x of the default distance (ex. 100m instead of 200m)
+* Default: object are going to be activated the 1x of the default distance
+* Far: object are going to be activated the 2x of the default distance (ex. 400m instead of 200m)
+* Very Far: object are going to be activated the 4x of the default distance (ex. 800m instead of 200m)
 
 ### Safe Mode
 
@@ -56,6 +56,15 @@ Mod rules settings refer to files downloaded from the server, that tell MOP what
 ### Rules Auto Update
 
 Allows you to disable and enable auto updates (enabled by default).
+
+### Auto Update Frequency
+This slider lets you adjust frequency of automatic update checks.
+
+**Note:** Rules Auto Update has to be enabled in order for this to work!
+
+* Daily: MOP will connect to the server after every 24 hours
+* Every 2 days: MOP will connect every 48 hours
+* Weekly: MOP will connect every 7 days
 
 ### Force Update
 
