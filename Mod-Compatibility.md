@@ -12,7 +12,7 @@ If you installed one of the mod listed below, but the rule file didn't download,
 
 # List of supported mods
 
-_Updated: 2020-13-04_
+_Updated: 2020-22-04_
 
 This is the list of changes applied if the mod is present:
 
@@ -119,3 +119,7 @@ Below each mod an explenation of why the mod is not supported is provided.
 ## [CheatBox](https://www.racedepartment.com/downloads/plugin-cheatbox.15685/)
 
 - Some functions may not work correctly (such as teleporting items)
+
+## [Projector Headlights](https://www.nexusmods.com/mysummercar/mods/214)
+
+- **Disables renderers toggling for Satsuma**
