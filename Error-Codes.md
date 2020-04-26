@@ -67,3 +67,6 @@ An error has occured while toggling Satsuma renderers.
 
 ## SATSUMA_ENGINE_RENDERER_TOGGLE_ISSUE
 Same as above, but only for engine renderers.
+
+## BOLTS_ANTI_UNLOAD_SCRIPT_ERROR (parent_name)/(object_name)
+Error with the script that is supposed to wipe empty the Load, Load float and Load array states of PlayMaker scripts at the object.
