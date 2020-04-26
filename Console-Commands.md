@@ -4,7 +4,7 @@ With the MOP 2.7, a set of console commands has been introduced. All commands lo
 
 Some commands may also have extra arguments, so for instance:
 
-`mop <command> <argument_0>`
+`mop <command> <argument_0> <argument_1> <argument_2>...`
 
 Here you can find the list of all available commands:
 
