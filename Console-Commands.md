@@ -40,6 +40,6 @@ Open custom rule file in the default text editor.
 
 Deletes the custom rule file. Use `mop reload` after using it, in order to apply the changes!
 
-## mop 	██████ ████
+## mop c████y
 
 ;)
