@@ -10,6 +10,30 @@ Rule files support has been introduced with MOP 2.5, and all of the provided fla
 
 If you want to learn more about what mods are compatible right now, visit [mod compatibility wiki](https://github.com/Athlon007/MOP/wiki/Mod-Compatibility).
 
+# Custom Rule File
+
+Custom rule files provide some extra customizability for the **advanced** users. In order to create one, open MSC Mod Loader console, and type:
+
+`mop new`
+
+This will create new Custom.txt file, and open it. Use flags below to add the rules. When you're done use:
+
+`mop reload`
+
+...to apply changes.
+
+If you want to edit the custom rule file, use:
+
+`mop open-custom`
+
+If you ever want to remove custom rule files, use:
+
+`mop delete-custom`
+
+**WARNING:** Using custom rule files may cause bugs and issues. If you experience any bugs, please remove it first. **USE ONLY AT YOUR OWN RISK!**
+
+# Flags
+
 ## Ignoring
 
 ### ignore: <object_name>
@@ -18,7 +42,7 @@ Makes MOP ignore provided item by it's gameObject name, but allows to still togg
 
 Example:
 
-`ignore: SATSUMA` 
+`ignore: SATSUMA(557kg,%20248)` 
 
 or 
 
