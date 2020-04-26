@@ -14,7 +14,7 @@ Returns the list of all available commands.
 
 ## mop version
 
-Returns the version of MOP.
+Returns the current version of MOP.
 
 ## mop rules
 
