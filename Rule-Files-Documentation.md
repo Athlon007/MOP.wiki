@@ -32,7 +32,7 @@ If you ever want to remove custom rule files, use:
 
 **WARNING:** Using custom rule files may cause bugs and issues. If you experience any bugs, please remove it first. **USE ONLY AT YOUR OWN RISK!**
 
-# If you're a modder
+# Mod Developers
 
 If you are a modder and want to create rule file, you may do that by creating a text file in MSC Mods folder -> Config -> Mod Settings -> MOP. Here create a text file called:
 
