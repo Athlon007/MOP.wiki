@@ -32,6 +32,14 @@ If you ever want to remove custom rule files, use:
 
 **WARNING:** Using custom rule files may cause bugs and issues. If you experience any bugs, please remove it first. **USE ONLY AT YOUR OWN RISK!**
 
+# If you're a modder
+
+If you are a modder and want to create rule file, you may do that by creating a text file in MSC Mods folder -> Config -> Mod Settings -> MOP. Here create a text file called:
+
+`YourModID.mopconfig`
+
+**Note:** mods may NOT include rule files in it's download source. You can upload rule file [here](https://docs.google.com/forms/d/e/1FAIpQLSfnLAHwvjESqOYhcMCst5iRRy6SK-JFdtO128Kuxeb-KXHpQA/viewform?usp=sf_link), where the file will be verified and uploaded to server.
+
 # Flags
 
 ## Ignoring
