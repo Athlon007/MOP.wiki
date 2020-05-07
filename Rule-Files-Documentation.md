@@ -100,7 +100,33 @@ Makes MOP ignore Satsuma's engine renderer.
 
 Prevents MOP from destroying empty beer bottles.
 
+## Custom.txt exclusive
+
+Some flags are only custom rule file exclusive. These are:
+
+### ignore_mod_vehicles
+
+Forces MOP to ignore mod vehicles (this used to be an option found in Advanced section of the settings).
+
+### toggle_all_vehicles_physics_only
+
+Forces MOP to toggle only it's physics, instead of the game object itself (this used to be an option found in Advanced section of the settings).
+
+### experimental_driveway_sector
+
+Enables experimental sector at the driveway.
+
+### experimental_satsuma_trunk
+
+Enables experimental Satsuma trunk system, that disables items that are left in the car's trunk.
+
 ## Notes
 * If the object has a space in its name, for instance "Some Object", you have to write the sapce in it's name using %20 (so using ASCII encoding). Example:
 
 `ignore: Some%20Object`
+
+## Banned phrases
+
+Some phrases are banned, in order to keep the MOP from not breaking, or MSCLoader itself. These words are:
+
+`MOP, MSCLoader, MSCUnloader, Steam, PLAYER, cObject, FPSCamera`
