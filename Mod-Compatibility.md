@@ -83,6 +83,7 @@ This is the list of changes applied if the mod is present:
 ## [Tangerine FZ-120 Pickup](https://www.nexusmods.com/mysummercar/mods/176)
 
 - Adds physics toggling for Tangerine pickup
+- **Prevents toggling of gasoline jerry can**
 
 ## [DonnerTechRacing Satsuma Turbocharger](https://www.racedepartment.com/downloads/donnertechracing-satsuma-turbocharger.31021/)
 
