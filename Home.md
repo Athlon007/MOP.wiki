@@ -88,22 +88,6 @@ After drinking a beer from beer case, the empty beer bottles are going to be des
 
 If enabled, MOP will not disable the body elements of Satsuma. This may fix issues with mods that attach to Satsuma itself. **Disabling it will decrease the performance**
 
-## Advanced
-
-Advanced settings of MOP. **DO NOT DISABLE ANYTHING**, unless you experience serious issues.
-
-**This section will be removed from MOP 2.8!**
-
-**WARNING**: NEVER change these values while in-game!
-
-### Ignore Mod Vehicles
-
-Makes MOP ignore vehicles from mods (such as Tangerine Pickup, Drivable Fury, etc.)
-
-### Toggle Vehicles Physics Only
-
-Let's MOP to toggle just vehicles' physics only, and not entire models. Will decrease performance boost, but may prevent conflicts with mods that attach something to Satsuma or other cars.
-
 ## Logging
 
 ### Open output_log.txt
