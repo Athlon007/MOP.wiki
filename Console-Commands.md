@@ -38,7 +38,11 @@ Open custom rule file in the default text editor.
 
 ## mop delete-custom
 
+_Added in MOP 2.8.3._
+
 Deletes the custom rule file. Use `mop reload` after using it, in order to apply the changes!
+
+## mop sector_debug (true/false)
 
 ## mop c████y
 
