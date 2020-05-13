@@ -90,6 +90,20 @@ Makes MOP toggle object as a vehicle.
 
 Makes MOP toggle object as a vehicle, but only toggles the car physics.
 
+### sector: < position > < scale > < rotation > < whitelist >
+
+`sector: 100.55,1,20 10,10,10 0,0,0 First Second Third Fourth`
+
+_Added in MOP 2.8.3._
+
+Letss you setup a custom sector - it acts like any other MOP sector. 
+
+Each value in coordinate have to be separated with a comma (,). Separating them with space will make MOP jump into the next value! Coordinates also support floating point numbers using a dot (.).
+
+<whitelist> can be infinitely long, and each object in it has to be separated by spacebar.
+
+You can make your life easier, by enabling command `mop sector_debug true`, which will render the colliders of sector (works only only while in main menu).
+
 ## Special Flags
 
 ### satsuma_ignore_engine_renderer
@@ -119,6 +133,12 @@ Enables experimental sector at the driveway.
 ### experimental_satsuma_trunk
 
 Enables experimental Satsuma trunk system, that disables items that are left in the car's trunk.
+
+### experimental_optimization
+
+_Added in MOP 2.8.3._
+
+Makes Satsuma despawn, if the it is being left in garage and the garage doors are closed.
 
 ## Notes
 * If the object has a space in its name, for instance "Some Object", you have to write the sapce in it's name using %20 (so using ASCII encoding). Example:
