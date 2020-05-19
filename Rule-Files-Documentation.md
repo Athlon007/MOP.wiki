@@ -148,7 +148,7 @@ _Added in MOP 2.8.3_
 
 `min_ver:2.8.3`
 
-Tells MOP that this specific ruel file requires MOP in the specific version, or newer.
+Tells MOP that this specific rule file requires MOP in the specific version, or newer.
 
 ## Notes
 * If the object has a space in its name, for instance "Some Object", you have to write the sapce in it's name using %20 (so using ASCII encoding). Example:
