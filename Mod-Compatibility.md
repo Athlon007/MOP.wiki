@@ -109,6 +109,14 @@ This is the list of changes applied if the mod is present:
 
 - **Disables renderers toggling for Satsuma**
 
+## [Rent Apartment](https://www.nexusmods.com/mysummercar/mods/237)
+
+_Minimum MSC Version: 2.9_
+
+- **Prevents disabling of 14 different Yard objects**
+- **Prevents disabling of computer**
+- Prevents disabling of TV remote
+
 # Not supported mods
 
 Below each mod an explenation of why the mod is not supported is provided.
