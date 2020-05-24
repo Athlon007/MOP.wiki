@@ -117,6 +117,10 @@ _Minimum MSC Version: 2.9_
 - **Prevents disabling of computer**
 - Prevents disabling of TV remote
 
+## [Satsuma GT Interior](https://www.nexusmods.com/mysummercar/mods/91)
+
+- **Disables renderer toggling for Satsuma**
+
 # Not supported mods
 
 Below each mod an explenation of why the mod is not supported is provided.
