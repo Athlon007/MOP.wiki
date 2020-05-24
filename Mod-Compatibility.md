@@ -121,7 +121,7 @@ _Minimum MSC Version: 2.9_
 
 - **Disables renderer toggling for Satsuma**
 
-# Not supported mods
+# Unsupported
 
 Below each mod an explenation of why the mod is not supported is provided.
 
