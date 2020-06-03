@@ -2,6 +2,15 @@ Welcome to the MOP wiki!
 
 Modern Optimization Plugin (MOP) improves the framerate of My Summer Car by disabling game objects that are far away, with the goal of maximum compatibility and user-friendliness.
 
+# What is disabled
+
+MOP categorizes game objects into 4 categories:
+
+- World Objects - so these are elements of the world (for example, buildings), but also NPC cars
+- Vehicles - all vehicles that are interactable by player
+- Items - stuff that player can pick up and interact with (like sausages)
+- Places - game objects of special significance, which can't be disabled, but their childs are
+
 # Settings
 
 MOP has several settings that help you adjust it for the best experience possible.
