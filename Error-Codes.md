@@ -24,7 +24,7 @@ Vehicle Toggling Error.
 
 **8:** Boat
 
-**9:** Combine (Experimental Version of the game)
+**9:** Combine.
 
 Anything above 9 is a vehicle mod.
 
