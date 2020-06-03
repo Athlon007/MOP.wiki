@@ -28,18 +28,33 @@ Vehicle Toggling Error.
 
 Anything above 9 is a vehicle mod.
 
-## ITEM_TOGGLE_ERROR
-Item Toggling Error.
-
 ## PLACE_TOGGLE_ERROR_X
 Places Toggling Error.
 
-**0:** YARD, STORE, REPAIRSHOP
+**0:** YARD
 
-**1:** INSPECTION, FARM
+**1:** STORE
 
-## TOGGLE_ALL_ERROR
-Error while toggling all elements.
+**2:** REPAIRSHOP
+
+**3:** INSPECTION
+
+**4:** FARM
+
+## TOGGLE_ALL_(type)
+Error in WorldManager.ToggleAll void.
+
+Types:
+
+**TOGGLE_ALL_WORLD_OBJECTS_ERROR:** World Objects
+
+**TOGGLE_ALL_VEHICLE_ERROR_(number):** Vehicle
+
+**TOGGLE_ALL_SATSUMA_TRUNK_ERROR:** Satsuma Storages
+
+**TOGGLE_ALL_ITEMS_ERROR:** Items
+
+**TOGGLE_ALL_PLACES_(number):** Places
 
 ## SAVE_HOOK_ERROR
 Error while hooking save game hook.
@@ -70,3 +85,21 @@ Same as above, but only for engine renderers.
 
 ## BOLTS_ANTI_LOAD_SCRIPT_ERROR (parent_name)/(object_name)
 Error with the script that is supposed to wipe empty the Load, Load float and Load array states of PlayMaker scripts at the object.
+
+## SATSUMA_TOGGLE_ELEMENTS_ERROR
+(2.9.6) Error in Satsuma.ToggleElements class.
+
+## VEHICLE_LOAD_ERROR_(Vehicle Name)
+(2.9.5) Error while loading vehicle (WorldManager.Initialize) class.
+
+## ITEM_TOGGLE_GATHER_ERROR
+(2.7) Error WorldManager.LoopRoutine while populating itemsToDisable and itemsToEnable lists.
+
+## ITEM_TOGGLE_ENABLE_ERROR
+(2.7) Error while enabling items from itemsToEnable list in WorldManager.LoopRoutine.
+
+## ITEM_TOGGLE_DISABLE_ERROR
+(2.7) Error while disabling items from itemsToEnable list in WorldManager.LoopRoutine.
+
+## SATSUMA_REG_PLATE_FIX_ERROR
+(2.9.5) Registry plate clipping fix error.
