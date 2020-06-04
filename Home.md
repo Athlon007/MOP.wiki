@@ -93,10 +93,6 @@ Takes you to [this page](http://athlon.kkmr.pl/mop).
 
 After drinking a beer from beer case, the empty beer bottles are going to be destroyed as soon as you drank the beer, which will slightly improve the performance.
 
-### SATSUMA: Toggle Physics Only
-
-If enabled, MOP will not disable the body elements of Satsuma. This may fix issues with mods that attach to Satsuma itself. **Disabling it will decrease the performance**
-
 ## Logging
 
 ### Open output_log.txt
