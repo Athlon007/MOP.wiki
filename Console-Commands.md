@@ -28,23 +28,35 @@ Opens the wiki page of rule files.
 
 Forces MOP to reload rule files.
 
-## mop new
+## mop new < file name (optional) >
+
+If no argument is provided, creates Custom.txt rule file.
+
+if argument is provided, creates a new rule file like it's a mod rule file (so for instance "Blah_blah.mopconfig")
+
+**WARNING:** Disable removing of unused rule files first!
 
 Creates a new custom rule file.
 
-## mop open-custom
+## mop open < file name >
 
-Open custom rule file in the default text editor.
+Opens the rule file by name
 
-## mop delete-custom
+## mop delete < file name >
 
-Deletes the custom rule file. Use `mop reload` after using it, in order to apply the changes!
+Deletes the rule files loader.
+
+Use `mop reload` after using it, in order to apply the changes!
 
 ## mop sector_debug (true/false)
 
 _Added in MOP 2.8.3._
 
 Enabled renderers of sectors.
+
+## mop cat < file name >
+
+Print the content of a rule file.
 
 ## mop c████y
 
