@@ -56,7 +56,23 @@ Enables framerate limiter, which locks the maximum FPS to Limit Framerate value.
 
 ### Limit Framerate
 
-If Enable Framerate Limiter is checked, this is the value to which framerate is limited to (you can set it from 20 to 120 FPS).
+If Enable Framerate Limiter is checked, this is the value to which framerate is limited to (you can set it from 20 to 200 FPS).
+
+### Adjust Shadows
+
+Enables the shadow distance adjusting.
+
+### Shadow Distance
+
+Distance up to which the shadows will be drawn (you can set it from 0 up to 4000).
+
+### Run in Background
+
+If unchecked, uppon Alt+Tab the game will pause.
+
+### Dynamic Draw Distance
+
+Automatically adjust depending on player's Y position - will increase the draw distance, if you're high, and decrease it if you're in the building.
 
 ## Mod Rules
 
@@ -120,3 +136,7 @@ Generates detailed report about your game, that includes:
 ## Changelog
 
 Here you can find the list of changes in the current MOP release.
+
+## Information
+
+Here you can find MOP version, Mod Loader version, system info, as well as the link to the homepage.
