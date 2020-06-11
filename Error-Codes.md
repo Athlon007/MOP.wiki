@@ -100,6 +100,3 @@ Error with the script that is supposed to wipe empty the Load, Load float and Lo
 
 ## ITEM_TOGGLE_DISABLE_ERROR
 (2.7) Error while disabling items from itemsToEnable list in WorldManager.LoopRoutine.
-
-## SATSUMA_REG_PLATE_FIX_ERROR
-(2.9.5) Registry plate clipping fix error.
