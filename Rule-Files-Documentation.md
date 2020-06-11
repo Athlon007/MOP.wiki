@@ -1,3 +1,5 @@
+**This documentation has been written for the MOP version 2.10.**
+
 # What are rule files?
 
 Rule files allow MOP to know, what exceptions are needed for it to
@@ -24,19 +26,19 @@ This will create new Custom.txt file, and open it. Use flags below to add the ru
 
 If you want to edit the custom rule file, use:
 
-`mop open-custom`
+`mop open custom`
 
 If you ever want to remove custom rule files, use:
 
-`mop delete-custom`
+`mop delete custom`
 
 **WARNING:** Using custom rule files may cause bugs and issues. If you experience any bugs, please remove it first. **USE ONLY AT YOUR OWN RISK!**
 
 # Mod Developers
 
-If you are a modder and want to create rule file, you may do that by creating a text file in MSC Mods folder -> Config -> Mod Settings -> MOP. Here create a text file called:
+If you are a modder and want to create rule file, you may do that by creating a rule file using this command:
 
-`YourModID.mopconfig`
+`mop new YourModID`
 
 **Note:** mods may NOT include rule files in it's download source. You can upload rule file [here](https://docs.google.com/forms/d/e/1FAIpQLSfnLAHwvjESqOYhcMCst5iRRy6SK-JFdtO128Kuxeb-KXHpQA/viewform?usp=sf_link), where the file will be verified and uploaded to server.
 
@@ -44,7 +46,7 @@ If you are a modder and want to create rule file, you may do that by creating a 
 
 ## Ignoring
 
-### ignore: <object_name>
+### ignore: [object_name]
 
 Makes MOP ignore provided item by it's gameObject name, but allows to still toggle it's physics
 
@@ -56,51 +58,54 @@ or
 
 `ignore: mop(Clone)`
 
-### ignore_full: <object_name>
+### ignore: [place] [object_name]
+
+If two arguments are provided, MOP will look for a Place (Yard, Store, RepairShop, Inspection, Farm), or in the Vehicle (Satsuma, Hayosiko, etc.), find the object with provided name in it, and make it NOT toggle it.
+
+Example:
+
+`ignore: SATSUMA(557kg,%20248) Chassis`
+
+`ignore: YARD bedroom`
+
+### ignore_full: [object_name]
 
 Will make MOP ignore object completely - including it's physics
 
-### ignore_at_place: <place_name> <object_name>
-
-Ignores object at given place (as gameObject name (YARD/STORE/REPAIRSHOP/INSPECTION/Farm)).
-
-### prevent_toggle_on_object: <vehicle_name> <object_name>
-
-**VEHICLES ONLY!** Prevents child of a vehicle object from being toggled.
 
 ## Toggling
 
-### toggle: <object_name>
+### toggle: [object_name] [method (Optional)]
 
-Makes MOP toggle entire gameObject by name.
+Makes MOP look for a object with provided name.
 
-### toggle_renderer: <object_name>
+By default, if no method is provided, makes it toggle as a world object (it will make it toggle 200 units away from player).
 
-Makes MOP toggle only object's renderer.
+#### Methods
 
-### toggle_item: <object_name>
+- renderer - toggle only the object's renderer
 
-Makes MOP toggle object as an item.
+- item - toggle it as an item
 
-### toggle_vehicle: <object_name>
+- vehicle - toggle it as a vehicle
 
-Makes MOP toggle object as a vehicle.
+- vehicle_physics - toggle it as a vehicle, but only toggle the physics
 
-### toggle_vehicle_physics_only: <object_name>
+Examples:
 
-Makes MOP toggle object as a vehicle, but only toggles the car physics.
+`toggle: Shed`
 
-### sector: < position > < scale > < rotation > < whitelist >
+`toggle: mop(Clone) item`
+
+### sector: [position] [scale] [rotation] [whitelist (Optional)]
 
 `sector: 100.55,1,20 10,10,10 0,0,0 First Second Third Fourth`
 
-_Added in MOP 2.8.3._
+Lets you setup a custom sector - it acts like any other MOP sector. 
 
-Letss you setup a custom sector - it acts like any other MOP sector. 
+Each value in coordinate has to be separated with a comma (,). Separating them with space will make MOP jump into the next value! Coordinates also support floating point numbers using a dot (.).
 
-Each value in coordinate have to be separated with a comma (,). Separating them with space will make MOP jump into the next value! Coordinates also support floating point numbers using a dot (.).
-
-<whitelist> can be infinitely long, and each object in it has to be separated by spacebar.
+**Whitelist** can be infinitely long, and each object in it has to be separated by a space. If the item you want MOP to whitelist has a space in it's name, put `%20` in it's name (ex. for item called `Some Item` use `Some%20Item`)
 
 You can make your life easier, by enabling command `mop sector_debug true`, which will render the colliders of sector (works only only while in main menu).
 
@@ -136,19 +141,17 @@ Enables experimental Satsuma trunk system, that disables items that are left in 
 
 ### experimental_optimization
 
-_Added in MOP 2.8.3._
-
 Makes Satsuma despawn, if the it is being left in garage and the garage doors are closed.
 
 ## MOP Related
 
 ### min_ver: < version number >
 
-_Added in MOP 2.8.3_
-
 `min_ver:2.8.3`
 
 Tells MOP that this specific rule file requires MOP in the specific version, or newer.
+
+**Always place it at the beginning of rule file!**
 
 ## Notes
 * If the object has a space in its name, for instance "Some Object", you have to write the sapce in it's name using %20 (so using ASCII encoding). Example:
@@ -157,6 +160,6 @@ Tells MOP that this specific rule file requires MOP in the specific version, or 
 
 ## Banned phrases
 
-Some phrases are banned, in order to keep the MOP from not breaking, or MSCLoader itself. These words are:
+Some phrases are banned, in order to keep the MOP integrity safe, or MSCLoader itself. Banned phrases are:
 
 `MOP, MSCLoader, MSCUnloader, Steam, PLAYER, cObject, FPSCamera`
