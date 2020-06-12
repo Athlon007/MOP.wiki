@@ -154,9 +154,7 @@ Tells MOP that this specific rule file requires MOP in the specific version, or 
 **Always place it at the beginning of rule file!**
 
 ## Notes
-* If the object has a space in its name, for instance "Some Object", you have to write the sapce in it's name using %20 (so using ASCII encoding). Example:
-
-`ignore: Some%20Object`
+* If the object has a space in its name, for instance "Some Object", you have to write the sapce in it's name using %20 (so using ASCII encoding). Example: `ignore: Some%20Object`
 
 ## Banned phrases
 
