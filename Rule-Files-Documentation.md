@@ -145,7 +145,7 @@ Makes Satsuma despawn, if the it is being left in garage and the garage doors ar
 
 ## MOP Related
 
-### min_ver: < version number >
+### min_ver: [version number]
 
 `min_ver:2.8.3`
 
