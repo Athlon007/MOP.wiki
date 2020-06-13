@@ -1,5 +1,7 @@
 **This documentation has been written for the MOP version 2.10.**
 
+**Current API Version:** 2
+
 # What are rule files?
 
 Rule files allow MOP to know, what exceptions are needed for it to
@@ -155,6 +157,8 @@ Tells MOP that this specific rule file requires MOP in the specific version, or 
 
 ## Notes
 * If the object has a space in its name, for instance "Some Object", you have to write the sapce in it's name using %20 (so using ASCII encoding). Example: `ignore: Some%20Object`
+
+* Unity pathfinding (ex. "YARD/Building") **DOES NOT WORK!**. If you want to find something at yard for instance, use "YARD Building" - MOP will find the object automatically.
 
 ## Banned phrases
 
