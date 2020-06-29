@@ -45,7 +45,7 @@ Here you can find the list of what things are being disabled by MOP. You may fin
 
 # Changelog
 
-## 2020-29-06
+## 2.11
 
 ### Sectors
 
@@ -53,5 +53,5 @@ Here you can find the list of what things are being disabled by MOP. You may fin
 
 ### World Objects
 
-- Added machine
-- Added certain objects from HUMANS gameobject: Kale, Juli, Kristian, Unto, Rauno, Alpo
+- Added `machine`
+- Added certain objects from `HUMANS` gameobject: `Kale, Juli, Kristian, Unto, Rauno, Alpo`
