@@ -45,7 +45,7 @@ Here you can find the list of what things are being disabled by MOP. You may fin
 
 # Changelog
 
-## 2020-29.06
+## 2020-29-06
 
 ### Sectors
 
