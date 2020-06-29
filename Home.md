@@ -95,6 +95,12 @@ This slider lets you adjust frequency of automatic update checks.
 
 Prevents MOP from deleting the unused rule files from mods that aren't installed anymore.
 
+### Verify Rule Files
+
+By default, MOP verifies all rule files that are installed upon update check. This is done so no potentially malicious or poorly configured rule files make their way into MOP, potentially harming performance, or even breaking the game. Rule files are verified by connecting to the rule files server.
+
+If you're mod maker, you may want to disable this rule file, if you plan on making rule file for Your mod.
+
 ### Force Update
 
 Forces MOP to redownload all config files from server, regardless of  Rules Auto Update value.
