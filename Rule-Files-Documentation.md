@@ -145,6 +145,12 @@ Enables experimental Satsuma trunk system, that disables items that are left in 
 
 Makes Satsuma despawn, if the it is being left in garage and the garage doors are closed.
 
+### experimental_save_optimization
+
+A very experimental feature, that's purpose is to optimize save and load of the game save. It tries to reduce the file size by removing useless entries (such as entries of items that have been destroyed).
+
+**This feature may break your save! Use only at your own risk!**
+
 ## MOP Related
 
 ### min_ver: [version number]
