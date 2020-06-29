@@ -1,10 +1,10 @@
-_Made for MOP 2.10, last updated: 2020-13-06_
+_Made for MOP 2.11, last updated: 2020-29-06_
 
 Here you can find the list of what things are being disabled by MOP. You may find it useful, if you're a mod maker making a rule file for your mod.
 
 # World Objects
 
-`CABIN, COTTAGE, DANCEHALL, PERAJARVI, SOCCER, WATERFACILITY, DRAGRACE, StrawberryField, DINGONBIISI, PartsSalesman, JunkCar1, JunkCar2, JunkCar3, JunkCar4, NPC_CARS, TRAFFIC, TRAIN, Buildings, TrafficSigns, StreetLights, HUMANS, TRACKFIELD, SkijumpHill, Factory, WHEAT, ROCKS, RAILROAD, AIRPORT, RAILROAD_TUNNEL, PierDancehall, PierRiver, PierStore, BRIDGE_dirt, BRIDGE_highway, BirdTower, SwampColliders, RYKIPOHJA, COMPUTER, HouseDrunkNew, tv(Clo01), chair(Clo02), chair(Clo05), bench(Clo01), bench(Clo02), table(Clo02), table(Clo03), table(Clo04), table(Clo05), desk(Clo01), arm chair(Clo01), haybale01, haybale02, haybale03, haybale04, haybale05, haybale06, haybale07, haybale08, haybale09, haybale10, haybale11, haybale12, haybale13, haybale14, haybale15, haybale16, haybale17, haybale18, haybale19, haybale20, haybale21, haybale22, haybale23`
+`CABIN, COTTAGE, DANCEHALL, PERAJARVI, SOCCER, WATERFACILITY, DRAGRACE, StrawberryField, DINGONBIISI, PartsSalesman, JunkCar1, JunkCar2, JunkCar3, JunkCar4, NPC_CARS, TRAFFIC, TRAIN, Buildings, TrafficSigns, StreetLights, HUMANS, TRACKFIELD, SkijumpHill, Factory, WHEAT, ROCKS, RAILROAD, AIRPORT, RAILROAD_TUNNEL, PierDancehall, PierRiver, PierStore, BRIDGE_dirt, BRIDGE_highway, BirdTower, SwampColliders, RYKIPOHJA, COMPUTER, HouseDrunkNew, tv(Clo01), chair(Clo02), chair(Clo05), bench(Clo01), bench(Clo02), table(Clo02), table(Clo03), table(Clo04), table(Clo05), desk(Clo01), arm chair(Clo01), haybale01, haybale02, haybale03, haybale04, haybale05, haybale06, haybale07, haybale08, haybale09, haybale10, haybale11, haybale12, haybale13, haybale14, haybale15, haybale16, haybale17, haybale18, haybale19, haybale20, haybale21, haybale22, haybale23, machine, Kale, Juli, Kristian, Unto, Rauno, Alpo`
 
 # Vehicles
 
@@ -41,4 +41,17 @@ Here you can find the list of what things are being disabled by MOP. You may fin
 
 # Sectors
 
-`ELEC_POLES, ELEC_POLES_COLL, TREES_MEDIUM3, TREES_SMALL1, TREES1_COLL, TREES2_COLL, TREES3_COLL, BUSHES3, BUSHES6, BUSHES7, BusStop, BusStop 1, MachineHall, Shed, Greenhouse, LOD, Home, Building, RadioMast, Bottom, PierHome, LAKE_VEGETATION, LakeNice`
+`ELEC_POLES, ELEC_POLES_COLL, TREES_MEDIUM3, TREES_SMALL1, TREES1_COLL, TREES2_COLL, TREES3_COLL, BUSHES3, BUSHES6, BUSHES7, BusStop, BusStop 1, MachineHall, Shed, Greenhouse, LOD, Home, Building, RadioMast, PierHome, LAKE_VEGETATION, LakeNice`
+
+# Changelog
+
+## 2020-29.06
+
+### Sectors
+
+- Removed `Bottom`
+
+### World Objects
+
+- Added machine
+- Added certain objects from HUMANS gameobject: Kale, Juli, Kristian, Unto, Rauno, Alpo
