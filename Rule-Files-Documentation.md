@@ -1,4 +1,4 @@
-**This documentation has been written for the MOP version 2.10.**
+**This documentation has been written for the MOP version 2.11.4.**
 
 **Current API Version:** 2
 
@@ -50,7 +50,9 @@ If you are a modder and want to create rule file, you may do that by creating a 
 
 ### ignore: [object_name]
 
-Makes MOP ignore provided item by it's gameObject name, but allows to still toggle it's physics
+Makes MOP ignore provided item by it's gameObject name, but allows to still toggle it's physics.
+
+It can also be used to make MOP ignore the renderer objects that have renderers and are parented to Satsuma, or Satsuma's childs.
 
 Example:
 
