@@ -121,6 +121,12 @@ _Minimum MSC Version: 2.9_
 
 - **Disables renderer toggling for Satsuma**
 
+## [Colorful Gauges 3](https://www.nexusmods.com/mysummercar/mods/30)
+
+- **Disables renderers toggling for Satsuma**
+
+## [Partition between trunk and interior](https://www.racedepartment.com/downloads/plugin-partition-between-trunk-and-interior-1-0-2a.22213/)
+
 # Unsupported mods
 
 Below each mod an explenation of why the mod is not supported is provided.
