@@ -138,6 +138,7 @@ Generates detailed report about your game, that includes:
 * Is it the Experimental version (only works if game is started with Steam)
 * List of installed mods
 * List of active rule files
+* Content of Custom.txt (if it exists)
 
 ## Changelog
 
